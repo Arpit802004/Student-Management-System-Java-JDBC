@@ -1,0 +1,13 @@
+﻿target/
+*.jar
+*.class
+.vscode/
+.idea/
+.env
+.env.*
+*.properties
+*.sql
+*.csv
+*.log
+Thumbs.db
+Desktop.ini
